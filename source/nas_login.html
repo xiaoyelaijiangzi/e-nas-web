@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>登录 · 我的云盘</title>
+  <style>
+    :root{font-family:system-ui,-apple-system,"Microsoft YaHei",sans-serif;color:#24334c;background:#f5f8fd}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh}button,input{font:inherit}
+    .page{min-height:100vh;display:grid;grid-template-columns:1fr 1fr}
+    .left{background:linear-gradient(145deg,#3a82f8 0%,#2669e5 60%,#194fbd 100%);color:#fff;padding:43px clamp(28px,5vw,76px);display:flex;flex-direction:column;overflow:hidden;position:relative}
+    .left:before,.left:after{content:"";position:absolute;border:1px solid #ffffff27;border-radius:50%;pointer-events:none}.left:before{width:620px;height:620px;right:-250px;top:160px}.left:after{width:430px;height:430px;right:-155px;top:252px}
+    .brand{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:760;position:relative;z-index:1}.mark{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:#ffffff28;font-size:24px}
+    .intro{margin:auto 0;max-width:520px;position:relative;z-index:1}.intro h1{font-size:clamp(35px,4vw,58px);line-height:1.18;letter-spacing:-.045em;margin:0 0 22px}.intro p{font-size:17px;color:#e2edff;line-height:1.9;margin:0}
+    .features{display:flex;gap:13px;flex-wrap:wrap;margin-top:36px}.feature{display:flex;align-items:center;gap:10px;padding:12px 16px;border:1px solid #ffffff3b;background:#ffffff1b;border-radius:12px;font-size:14px}.feature span{font-size:19px}
+    .illustration{margin-top:45px;max-width:470px;height:183px;border-radius:20px;background:#ffffff24;border:1px solid #ffffff47;box-shadow:0 22px 42px #073f9c30;transform:rotate(-3deg);padding:19px 22px}.illus-head{display:flex;align-items:center;gap:7px}.illus-dot{width:8px;height:8px;border-radius:50%;background:#ffffff9a}.illus-line{margin:18px 0;height:10px;width:62%;border-radius:8px;background:#ffffff6b}.illus-cards{display:flex;gap:12px}.illus-card{height:78px;flex:1;background:#ffffffbc;border-radius:11px;display:grid;place-items:center;color:#3780ef;font-size:30px}
+    .left-foot{position:relative;z-index:1;color:#d0e0ff;font-size:12px}
+    .right{display:flex;align-items:center;justify-content:center;padding:48px 24px}.form-wrap{width:min(100%,420px)}.eyebrow{display:inline-block;border-radius:99px;color:#2d75ec;background:#e8f1ff;padding:7px 12px;font-size:12px;font-weight:700;margin-bottom:22px}
+    .form-wrap h2{font-size:34px;letter-spacing:-.04em;margin:0 0 10px}.subtitle{color:#8997aa;margin:0 0 36px;font-size:15px;line-height:1.6}
+    label{display:block;font-size:14px;font-weight:650;margin:19px 0 9px}.input-wrap{position:relative}.input-wrap input{width:100%;height:52px;border:1px solid #dce5f0;border-radius:12px;background:#fff;padding:0 16px;outline:none;color:#21314d;transition:border-color .2s,box-shadow .2s}.input-wrap input:focus{border-color:#4a8af3;box-shadow:0 0 0 4px #4a8af31b}.input-wrap input::placeholder{color:#a8b5c5}.password input{padding-right:70px}.show{position:absolute;right:8px;top:8px;border:0;border-radius:8px;background:transparent;color:#6f83a2;height:36px;padding:0 10px;cursor:pointer}.show:hover{background:#f0f5fc;color:#347af2}
+    .submit{width:100%;height:52px;border:0;border-radius:12px;margin-top:27px;background:#347af2;color:white;font-weight:700;cursor:pointer;box-shadow:0 9px 20px #347af233}.submit:hover{background:#246ce7}.submit:disabled{opacity:.7;cursor:wait}
+    .error{min-height:22px;margin-top:12px;color:#cf4141;font-size:13px}.privacy{margin:28px 0 0;display:flex;align-items:flex-start;gap:9px;color:#9aa8b8;font-size:12px;line-height:1.6}.privacy span{font-size:17px}
+    @media(max-width:850px){.page{grid-template-columns:minmax(0,1fr)}.left,.right,.form-wrap{min-width:0}.left{min-height:220px;padding:24px}.intro{margin:35px 0 0}.intro h1{font-size:31px;margin-bottom:8px}.intro p{font-size:14px}.features,.illustration,.left-foot{display:none}.right{align-items:flex-start;padding:38px 24px}.form-wrap h2{font-size:28px}.subtitle{margin-bottom:25px}}
+  </style>
+</head>
+<body>
+<div class="page">
+  <section class="left">
+    <div class="brand"><span class="mark">☁</span>我的云盘</div>
+    <div class="intro"><h1>你的文件，<br>随时随地都在。</h1><p>安全访问私人空间，轻松查看照片、在线播放视频，并管理保存在家中电脑上的文件。</p>
+      <div class="features"><div class="feature"><span>▧</span>图片预览</div><div class="feature"><span>▷</span>视频播放</div><div class="feature"><span>⇧</span>便捷上传</div></div>
+      <div class="illustration"><div class="illus-head"><span class="illus-dot"></span><span class="illus-dot"></span><span class="illus-dot"></span></div><div class="illus-line"></div><div class="illus-cards"><div class="illus-card">▧</div><div class="illus-card">▷</div><div class="illus-card">▤</div></div></div>
+    </div><div class="left-foot">私人云盘 · 远程访问测试</div>
+  </section>
+  <main class="right"><div class="form-wrap"><span class="eyebrow">欢迎回来</span><h2>登录你的云盘</h2><p class="subtitle">输入账号和密码，继续访问你的文件。</p>
+    <form id="loginForm"><label for="username">账号</label><div class="input-wrap"><input id="username" name="username" autocomplete="username" placeholder="请输入账号" required autofocus></div>
+      <label for="password">密码</label><div class="input-wrap password"><input id="password" name="password" type="password" autocomplete="current-password" placeholder="请输入密码" required><button class="show" id="showPassword" type="button" aria-label="显示密码">显示</button></div>
+      <button class="submit" id="submit" type="submit">登录云盘</button><div class="error" id="error" role="alert"></div></form>
+    <p class="privacy"><span>♧</span>登录后可访问 E 盘测试文件夹；请勿在公共设备上保存密码。</p>
+  </div></main>
+</div>
+<script>
+const form=document.getElementById('loginForm'),password=document.getElementById('password'),show=document.getElementById('showPassword'),submit=document.getElementById('submit'),error=document.getElementById('error');
+show.onclick=()=>{const visible=password.type==='text';password.type=visible?'password':'text';show.textContent=visible?'显示':'隐藏';show.setAttribute('aria-label',visible?'显示密码':'隐藏密码')};
+form.onsubmit=async event=>{event.preventDefault();error.textContent='';submit.disabled=true;submit.textContent='正在登录…';try{const response=await fetch('/api/login',{method:'POST',headers:{'Content-Type':'application/json','X-NAS-Login':'1'},body:JSON.stringify({username:document.getElementById('username').value.trim(),password:password.value})});if(!response.ok)throw new Error(await response.text()||'登录失败');location.href=location.pathname+location.search}catch(e){error.textContent=e.message;submit.disabled=false;submit.textContent='登录云盘'}};
+</script>
+</body>
+</html>
